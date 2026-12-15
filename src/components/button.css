@@ -1,0 +1,43 @@
+.g-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-1-5); flex: none;
+  height: var(--size-control-md); padding: 0 var(--space-3);
+  border: 0; border-radius: var(--radius-md); cursor: pointer; white-space: nowrap; text-decoration: none;
+  font: var(--type-label-weight) var(--type-label-size)/var(--type-label-line) var(--type-label-family);
+  background: var(--color-action-secondary-background); color: var(--color-action-secondary-foreground);
+}
+.g-btn[data-size=xs] { height: var(--size-control-xs); padding: 0 var(--space-1-5); font-size: var(--type-caption-size); }
+.g-btn[data-size=sm] { height: var(--size-control-sm); padding: 0 var(--space-2); }
+.g-btn[data-size=lg] { height: var(--size-control-lg); padding: 0 var(--space-4); font-size: var(--type-body-default-size); }
+.g-btn[data-icon-only] { aspect-ratio: 1; padding: 0; }
+.g-btn[data-variant=primary] { background: var(--color-action-primary-background); color: var(--color-action-primary-foreground); }
+.g-btn[data-variant=danger] { background: var(--color-action-danger-background); color: var(--color-action-danger-foreground); }
+.g-btn[data-variant=ghost] { background: transparent; color: var(--color-text-primary); box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.g-btn[data-variant=quiet] { background: transparent; color: var(--color-text-secondary); }
+[data-ds-theme] .g-btn[data-variant=ghost]:hover, [data-ds-theme] .g-btn[data-variant=quiet]:hover { background: var(--color-surface-sunken); color: var(--color-text-primary); }
+/* Client areas (Roda inside Gloo) keep the generic hover. Gloo's own frame uses the rules below. */
+[data-ds-theme] .g-btn:not(:disabled):hover { filter: brightness(1.08); }
+[data-ds-theme] .g-btn[data-state=hover] { filter: brightness(1.25); }
+
+/* Gloo's own look, round 2 (handoff 16): a hover shows at a glance. Primary stays black, pink never fills a button.
+   Secondary (and ghost, which now matches it) is an outline with a mid gray line that holds on every surface. */
+.g-btn:not([data-ds-theme] *) { transition: background-color .12s, box-shadow .12s, transform .12s, color .12s; }
+.g-btn[data-variant=secondary]:not([data-ds-theme] *), .g-btn[data-variant=ghost]:not([data-ds-theme] *) { background: transparent; color: var(--color-text-primary); box-shadow: inset 0 0 0 1px var(--color-border-control); }
+.g-btn[data-variant=secondary]:not([data-ds-theme] *):not(:disabled):hover, .g-btn[data-variant=ghost]:not([data-ds-theme] *):not(:disabled):hover,
+.g-btn[data-variant=secondary][data-state=hover]:not([data-ds-theme] *), .g-btn[data-variant=ghost][data-state=hover]:not([data-ds-theme] *) { background: var(--color-action-secondary-hover); box-shadow: inset 0 0 0 1px var(--color-text-primary); }
+.g-btn[data-variant=secondary]:not([data-ds-theme] *):not(:disabled):active, .g-btn[data-variant=ghost]:not([data-ds-theme] *):not(:disabled):active { background: var(--color-action-secondary-pressed); box-shadow: inset 0 0 0 1.5px var(--color-text-primary); }
+.g-btn[data-variant=primary]:not([data-ds-theme] *):not(:disabled):hover, .g-btn[data-variant=primary][data-state=hover]:not([data-ds-theme] *) { background: var(--color-action-primary-hover); transform: translateY(-1px); box-shadow: var(--elevation-lift); }
+.g-btn[data-variant=primary]:not([data-ds-theme] *):not(:disabled):active { background: var(--color-action-primary-pressed); transform: none; box-shadow: none; }
+.g-btn[data-variant=danger]:not([data-ds-theme] *):not(:disabled):hover { background: var(--color-action-danger-hover); transform: translateY(-1px); box-shadow: var(--elevation-lift); }
+.g-btn[data-variant=danger]:not([data-ds-theme] *):not(:disabled):active { background: var(--color-action-danger-pressed); transform: none; box-shadow: none; }
+.g-btn[data-variant=quiet]:not([data-ds-theme] *):not(:disabled):hover, .g-btn[data-variant=quiet][data-state=hover]:not([data-ds-theme] *) { background: var(--color-action-quiet-hover); color: var(--color-text-primary); }
+.g-btn[data-variant=quiet]:not([data-ds-theme] *):not(:disabled):active { background: var(--color-action-quiet-pressed); color: var(--color-text-primary); }
+@media (prefers-reduced-motion: reduce) { .g-btn:not([data-ds-theme] *) { transition: none; } .g-btn:not([data-ds-theme] *):hover { transform: none !important; } }
+.g-btn[data-state=focus] { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.g-btn:disabled { opacity: .45; cursor: not-allowed; }
+/* Icon box is square and the label sits on whole-pixel lines, so the icon centers on the cap height (backlog fix). */
+.g-btn-icon { display: inline-grid; place-items: center; width: 16px; height: 16px; flex: none; }
+.g-btn-icon > svg { display: block; }
+.g-btn-label { display: block; }
+.g-btn-spin { width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: g-spin .9s linear infinite; }
+@keyframes g-spin { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) { .g-btn-spin { animation: none; } }

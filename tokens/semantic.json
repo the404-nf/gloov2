@@ -1,0 +1,1046 @@
+{
+  "color": {
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{color.black}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.50}",
+            "usage": [
+              "text",
+              "control-text"
+            ]
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.gray.650}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.400}",
+            "usage": [
+              "text",
+              "control-text"
+            ]
+          }
+        }
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.gray.600}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.450}",
+            "usage": [
+              "caption"
+            ]
+          }
+        },
+        "$description": "captions only, under 4.5:1 on most fills"
+      },
+      "link": {
+        "$type": "color",
+        "$value": "{color.pink.700}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.pink.300}",
+            "usage": [
+              "link"
+            ]
+          }
+        }
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$type": "color",
+        "$value": "{color.white}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.950}",
+            "usage": [
+              "surface",
+              "control-fill"
+            ]
+          }
+        }
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "{color.gray.25}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.925}",
+            "usage": [
+              "surface",
+              "control-fill"
+            ]
+          }
+        }
+      },
+      "sunken": {
+        "$type": "color",
+        "$value": "{color.gray.75}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.850}",
+            "usage": [
+              "surface",
+              "control-fill"
+            ]
+          }
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{color.white}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.900}",
+            "usage": [
+              "surface"
+            ]
+          }
+        }
+      }
+    },
+    "border": {
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.gray.100}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.800}",
+            "usage": [
+              "divider"
+            ]
+          }
+        },
+        "$description": "dividers only, 1.2:1 is too faint for a control edge"
+      },
+      "default": {
+        "$type": "color",
+        "$value": "{color.gray.200}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.750}",
+            "usage": [
+              "divider",
+              "control-edge"
+            ]
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.gray.500}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.500}",
+            "usage": [
+              "field-edge",
+              "control-edge"
+            ]
+          }
+        }
+      },
+      "control": {
+        "$type": "color",
+        "$value": "{color.gray.475}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.525}",
+            "usage": [
+              "control-edge"
+            ]
+          }
+        },
+        "$description": "the line of an outline control; darker than the dividers so it holds on every surface"
+      }
+    },
+    "focus": {
+      "ring": {
+        "$type": "color",
+        "$value": "{color.pink.500}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.pink.500}",
+            "usage": [
+              "focus"
+            ]
+          }
+        },
+        "$description": "the focus ring only"
+      }
+    },
+    "accent": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.pink.500}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.pink.500}",
+            "usage": [
+              "graphics"
+            ]
+          }
+        },
+        "$description": "graphics only, 3.3:1 on white"
+      }
+    },
+    "selection": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.blue.600}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.blue.600}",
+            "usage": [
+              "canvas-chrome"
+            ]
+          }
+        },
+        "$description": "Canvas selection only"
+      }
+    },
+    "action": {
+      "primary": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.black}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.50}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.gray.690}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.350}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.gray.675}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.400}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.white}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.black}",
+              "usage": [
+                "control-text"
+              ]
+            }
+          }
+        }
+      },
+      "secondary": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.75}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.850}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.gray.75}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.800}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.gray.75}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.800}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.black}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.50}",
+              "usage": [
+                "control-text"
+              ]
+            }
+          }
+        }
+      },
+      "danger": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.red.700}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.red.400}",
+              "usage": [
+                "gloo-ui"
+              ]
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.red.800}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.red.300}",
+              "usage": [
+                "gloo-ui"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.white}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.black}",
+              "usage": [
+                "gloo-ui"
+              ]
+            }
+          }
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.red.900}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.red.200}",
+              "usage": [
+                "gloo-ui"
+              ]
+            }
+          }
+        }
+      },
+      "quiet": {
+        "hover": {
+          "$type": "color",
+          "$value": "{color.gray.75}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.800}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "pressed": {
+          "$type": "color",
+          "$value": "{color.gray.200}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.750}",
+              "usage": [
+                "control-fill"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "status": {
+      "neutral": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.gray.75}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.850}",
+              "usage": [
+                "status-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.black}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.50}",
+              "usage": [
+                "status-text"
+              ]
+            }
+          }
+        }
+      },
+      "accent": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.pink.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#ff3d8b2b",
+              "usage": [
+                "status-fill",
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.pink.700}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.pink.300}",
+              "usage": [
+                "status-text",
+                "control-text"
+              ]
+            }
+          }
+        }
+      },
+      "info": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.blue.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#8fb0ff21",
+              "usage": [
+                "status-fill",
+                "control-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.blue.700}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.blue.400}",
+              "usage": [
+                "status-text"
+              ]
+            }
+          }
+        }
+      },
+      "success": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.green.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#5fd39a21",
+              "usage": [
+                "status-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.green.700}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.green.400}",
+              "usage": [
+                "status-text"
+              ]
+            }
+          }
+        }
+      },
+      "warning": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.amber.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#f5c45121",
+              "usage": [
+                "status-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.amber.800}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.amber.400}",
+              "usage": [
+                "status-text"
+              ]
+            }
+          }
+        }
+      },
+      "danger": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.red.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#ff6b6b26",
+              "usage": [
+                "status-fill"
+              ]
+            }
+          }
+        },
+        "foreground": {
+          "$type": "color",
+          "$value": "{color.red.700}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.red.400}",
+              "usage": [
+                "status-text",
+                "control-text"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "relation": {
+      "component": {
+        "line": {
+          "$type": "color",
+          "$value": "{color.pink.500}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.pink.400}",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "a component in a relationship graph: its dot and its line when pointed at"
+        },
+        "fill": {
+          "$type": "color",
+          "$value": "{color.pink.50}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#ff3d8b24",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "the tint behind a component chip"
+        }
+      },
+      "token": {
+        "line": {
+          "$type": "color",
+          "$value": "{color.violet.600}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.violet.400}",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "a token in a relationship graph"
+        },
+        "fill": {
+          "$type": "color",
+          "$value": "{color.violet.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#a58bff24",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "the tint behind a token chip"
+        }
+      },
+      "pattern": {
+        "line": {
+          "$type": "color",
+          "$value": "{color.green.700}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.green.400}",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "a pattern in a relationship graph"
+        },
+        "fill": {
+          "$type": "color",
+          "$value": "{color.green.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#5fd39a1f",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "the tint behind a pattern chip"
+        }
+      },
+      "primitive": {
+        "line": {
+          "$type": "color",
+          "$value": "{color.amber.600}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.amber.400}",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "a primitive in a relationship graph"
+        },
+        "fill": {
+          "$type": "color",
+          "$value": "{color.amber.100}",
+          "$extensions": {
+            "gloo": {
+              "dark": "#f5c4511f",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "the tint behind a primitive chip"
+        }
+      },
+      "idle": {
+        "line": {
+          "$type": "color",
+          "$value": "{color.gray.300}",
+          "$extensions": {
+            "gloo": {
+              "dark": "{color.gray.700}",
+              "usage": [
+                "graph"
+              ]
+            }
+          },
+          "$description": "a line nobody is pointing at"
+        }
+      }
+    },
+    "code": {
+      "keyword": {
+        "$type": "color",
+        "$value": "{color.violet.700}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.violet.300}",
+            "usage": [
+              "code"
+            ]
+          }
+        },
+        "$description": "keywords in a code block"
+      },
+      "string": {
+        "$type": "color",
+        "$value": "{color.green.700}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.green.400}",
+            "usage": [
+              "code"
+            ]
+          }
+        },
+        "$description": "text in quotes in a code block"
+      },
+      "comment": {
+        "$type": "color",
+        "$value": "{color.gray.500}",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.450}",
+            "usage": [
+              "code"
+            ]
+          }
+        },
+        "$description": "comments in a code block"
+      }
+    },
+    "selected": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.black}",
+        "$description": "A chosen option, such as a size or a filter.",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.gray.50}",
+            "usage": [
+              "control-fill"
+            ]
+          }
+        }
+      },
+      "foreground": {
+        "$type": "color",
+        "$value": "{color.white}",
+        "$description": "Text on a chosen option.",
+        "$extensions": {
+          "gloo": {
+            "dark": "{color.black}",
+            "usage": [
+              "control-text"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "elevation": {
+    "1": {
+      "$type": "shadow",
+      "$value": "0 0 0 1px #ececef, 0 1px 2px rgba(11,11,15,.05)",
+      "$extensions": {
+        "gloo": {
+          "dark": "0 0 0 1px #26252c",
+          "usage": [
+            "surface"
+          ]
+        }
+      }
+    },
+    "2": {
+      "$type": "shadow",
+      "$value": "0 0 0 1px #ececef, 0 8px 24px -6px rgba(11,11,15,.14)",
+      "$extensions": {
+        "gloo": {
+          "dark": "0 0 0 1px #302f37, 0 12px 32px -8px rgba(0,0,0,.55)",
+          "usage": [
+            "surface"
+          ]
+        }
+      }
+    },
+    "3": {
+      "$type": "shadow",
+      "$value": "0 0 0 1px #ececef, 0 30px 60px -24px rgba(11,11,15,.35)",
+      "$extensions": {
+        "gloo": {
+          "dark": "0 0 0 1px #302f37, 0 30px 60px -20px rgba(0,0,0,.7)",
+          "usage": [
+            "surface"
+          ]
+        }
+      }
+    },
+    "lift": {
+      "$type": "shadow",
+      "$value": "0 4px 10px -4px rgba(11,11,15,.45)",
+      "$extensions": {
+        "gloo": {
+          "dark": "0 4px 10px -4px rgba(0,0,0,.7)",
+          "usage": [
+            "control"
+          ]
+        }
+      },
+      "$description": "a pressable control lifted 1px on hover"
+    }
+  },
+  "type": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.title}",
+        "fontWeight": 800,
+        "fontSize": {
+          "value": 56,
+          "unit": "px"
+        },
+        "lineHeight": {
+          "value": 60,
+          "unit": "px"
+        },
+        "letterSpacing": "-0.025em"
+      }
+    },
+    "score": {
+      "$type": "typography",
+      "$description": "The one big number on a page, such as health.",
+      "$value": {
+        "fontFamily": "{font.family.title}",
+        "fontWeight": 700,
+        "fontSize": {
+          "value": 72,
+          "unit": "px"
+        },
+        "lineHeight": {
+          "value": 72,
+          "unit": "px"
+        },
+        "letterSpacing": "-0.03em"
+      }
+    },
+    "number": {
+      "$type": "typography",
+      "$description": "Numbers in summary tiles.",
+      "$value": {
+        "fontFamily": "{font.family.title}",
+        "fontWeight": 700,
+        "fontSize": {
+          "value": 40,
+          "unit": "px"
+        },
+        "lineHeight": {
+          "value": 44,
+          "unit": "px"
+        },
+        "letterSpacing": "-0.02em"
+      }
+    },
+    "title": {
+      "1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.title}",
+          "fontWeight": 700,
+          "fontSize": {
+            "value": 32,
+            "unit": "px"
+          },
+          "lineHeight": {
+            "value": 40,
+            "unit": "px"
+          },
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.title}",
+          "fontWeight": 700,
+          "fontSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "lineHeight": {
+            "value": 32,
+            "unit": "px"
+          },
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.title}",
+          "fontWeight": 600,
+          "fontSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "lineHeight": {
+            "value": 24,
+            "unit": "px"
+          },
+          "letterSpacing": "-0.01em"
+        }
+      }
+    },
+    "body": {
+      "doc": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.ui}",
+          "fontWeight": 400,
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "lineHeight": {
+            "value": 24,
+            "unit": "px"
+          },
+          "letterSpacing": "0"
+        }
+      },
+      "default": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.family.ui}",
+          "fontWeight": 400,
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "lineHeight": {
+            "value": 20,
+            "unit": "px"
+          },
+          "letterSpacing": "0"
+        }
+      }
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.ui}",
+        "fontWeight": 600,
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "lineHeight": {
+          "value": 16,
+          "unit": "px"
+        },
+        "letterSpacing": "0"
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.ui}",
+        "fontWeight": 500,
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "lineHeight": {
+          "value": 16,
+          "unit": "px"
+        },
+        "letterSpacing": "0"
+      }
+    },
+    "code": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.mono}",
+        "fontWeight": 400,
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "lineHeight": {
+          "value": 20,
+          "unit": "px"
+        },
+        "letterSpacing": "0"
+      }
+    }
+  },
+  "layout": {
+    "$type": "dimension",
+    "section": {
+      "$value": "{space.10}",
+      "$description": "Between the sections of a page, and between a page's main column and its rail. Raised from 20 to 40 on 2 Dec so sections read as separate.",
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "group": {
+      "$value": "{space.6}",
+      "$description": "Between groups inside a section or a rail.",
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "between-groups"
+          ]
+        }
+      }
+    },
+    "heading": {
+      "$value": "{space.3}",
+      "$description": "From a section heading to its content.",
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "between-components"
+          ]
+        }
+      }
+    },
+    "page": {
+      "$value": {
+        "value": 880,
+        "unit": "px"
+      },
+      "$description": "Widest a page's content column gets. Single column, no rails (calmer pass, 3 Dec).",
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "reading": {
+      "$value": {
+        "value": 800,
+        "unit": "px"
+      },
+      "$description": "Column width for pages read top to bottom: proposals, releases, roster.",
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    }
+  }
+}

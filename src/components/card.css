@@ -1,0 +1,2 @@
+.g-card { border-radius: var(--radius-lg); box-shadow: inset 0 0 0 1px var(--color-border-subtle); padding: var(--space-3); }
+.g-card-title { margin: 0 0 var(--space-2); font: var(--font-weight-semibold) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family); color: var(--color-text-secondary); }

@@ -1,0 +1,108 @@
+/* Journey page (Flow) and Business context (handoff 5). Every color from tokens.
+   The strip's px sizes are the wireframe grid the "other paths" drawing is laid on: 126 by 196 frames, 28 apart. */
+
+/* ---- Flow: the strip ---- */
+.jflow { display: flex; flex-direction: column; gap: var(--space-4); }
+.jsteps { position: relative; display: flex; gap: 28px; overflow-x: auto; padding: var(--space-1) var(--space-1) var(--space-2); margin: 0 calc(-1 * var(--space-1)); scrollbar-width: thin; }
+.jsteps[data-paths] { padding-top: 66px; padding-bottom: 62px; }
+.jstep { position: relative; flex: none; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 0; border: 0; background: transparent; color: var(--color-text-secondary); font: inherit; text-align: left; cursor: pointer; }
+.jstep + .jstep::before { content: ""; position: absolute; left: -22px; top: calc(50% - 16px); width: 16px; height: 1px; background: var(--color-text-tertiary); opacity: .5; }
+.jstep + .jstep::after { content: ""; position: absolute; left: -11px; top: calc(50% - 19px); width: 6px; height: 6px; border-top: 1px solid var(--color-text-tertiary); border-right: 1px solid var(--color-text-tertiary); transform: rotate(45deg); opacity: .5; }
+.jstep[aria-pressed=true] { color: var(--color-text-primary); }
+.jstep:focus-visible { outline: none; }
+.jstep:focus-visible .jwf { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.jsn { display: flex; align-items: baseline; gap: var(--space-2); font: var(--font-weight-semibold) var(--type-body-default-size)/var(--type-body-default-line) var(--type-body-default-family); }
+.jsn small { color: var(--color-text-tertiary); font-weight: var(--font-weight-regular); font-variant-numeric: tabular-nums; }
+
+.jwf { display: flex; flex-direction: column; gap: var(--space-2); width: 126px; height: 196px; box-sizing: border-box; padding: var(--space-4) var(--space-3) var(--space-3); border-radius: var(--radius-xl); background: var(--color-surface-raised); transition: box-shadow .12s; }
+.jstep:hover .jwf { background: var(--color-surface-sunken); }
+.jstep[aria-pressed=true] .jwf { background: var(--color-surface-canvas); box-shadow: inset 0 0 0 2px var(--color-text-primary); }
+.jwf i { display: block; flex: none; height: 6px; border-radius: 3px; background: var(--color-border-default); }
+.jwf .j-t { width: 56%; height: 8px; margin-bottom: var(--space-1); background: var(--color-text-tertiary); opacity: .7; }
+.jwf .j-tt { width: 70%; height: 8px; margin-top: auto; background: var(--color-text-tertiary); opacity: .7; }
+.jwf .j-s { width: 42%; }
+.jwf .j-r { height: 26px; border-radius: var(--radius-sm); }
+.jwf .j-f, .jwf .j-f2 { height: 18px; border-radius: 5px; background: transparent; box-shadow: inset 0 0 0 1px var(--color-text-tertiary); opacity: .6; }
+.jwf .j-f2 { width: 50%; }
+.jwf .j-o { height: 24px; border-radius: var(--radius-sm); background: transparent; box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.jwf .j-o:nth-child(2) { box-shadow: inset 0 0 0 1.5px var(--color-text-tertiary); }
+.jwf .j-b { height: 20px; margin-top: auto; border-radius: var(--radius-sm); background: var(--color-text-primary); }
+.jwf .j-tt + .j-b { margin-top: 0; }
+.jwf .j-b2 { height: 20px; margin-top: auto; border-radius: var(--radius-sm); background: transparent; box-shadow: inset 0 0 0 1px var(--color-text-tertiary); }
+.jwf .j-c { width: 28px; height: 28px; margin: var(--space-2) 0 var(--space-1); border-radius: var(--radius-full); background: var(--color-text-tertiary); opacity: .5; }
+
+.jpaths { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.jpaths path { fill: none; stroke: var(--color-text-tertiary); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+.jpaths text { fill: var(--color-text-secondary); font: var(--font-weight-regular) var(--type-label-size)/16px var(--type-label-family); text-anchor: middle; }
+.jrow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); }
+.jrow p { margin: 0; }
+.jrow .g-btn { margin-left: calc(-1 * var(--space-2)); }
+
+/* ---- Flow: the open step ---- */
+.jdet { display: flex; flex-direction: column; gap: var(--layout-group); padding: var(--space-6); border-radius: var(--radius-xl); background: var(--color-surface-raised); }
+.jdet-h { display: flex; flex-direction: column; gap: var(--space-1); }
+.jdet-h p { margin: 0; max-width: 64ch; }
+.jdet .crow { box-shadow: inset 0 -1px 0 var(--color-border-default); }
+.jdet .crow:last-child { box-shadow: none; }
+.jh4 { margin: 0 0 var(--space-2); color: var(--color-text-secondary); font: var(--font-weight-semibold) var(--type-body-default-size)/var(--type-body-default-line) var(--type-body-default-family); }
+.jdet2 { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--layout-group) var(--space-4); align-items: start; }
+.jchips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+/* ---- Relationships: the middle is the strip in small ---- */
+.jhub { display: flex; gap: var(--space-1); padding: var(--space-3); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+.jhub i { width: 14px; height: 22px; border-radius: 3px; background: var(--color-surface-sunken); box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.jhub i:nth-child(4) { box-shadow: inset 0 0 0 1.5px var(--color-text-primary); }
+.onode[data-k=prod] { background: var(--color-surface-sunken); }
+
+/* ---- Business context ---- */
+.bhead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); }
+.bhead small { color: var(--color-text-tertiary); font: var(--font-weight-regular) var(--type-label-size)/var(--type-label-line) var(--type-label-family); }
+.bwhen { display: flex; flex-direction: column; gap: var(--space-1); }
+.bwhen p { margin: 0; }
+.bh2 { margin: 0; font: var(--type-title-3-weight) var(--type-title-2-size)/var(--type-title-2-line) var(--type-title-2-family); }
+.crow[aria-expanded=true] { box-shadow: none; }
+.crow[aria-expanded=true] .crow-l { text-decoration: underline; text-underline-offset: 3px; }
+.bdet { display: flex; flex-direction: column; gap: var(--space-4); margin: 0 0 var(--space-3); padding: var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--color-surface-raised); }
+.bdet p { margin: 0; max-width: 64ch; }
+.bkv { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: var(--space-2) var(--space-4); margin: 0; }
+.bkv dt { color: var(--color-text-secondary); }
+.bkv dd { margin: 0; }
+.bdet .g-btn { margin-left: calc(-1 * var(--space-2)); }
+
+@media (max-width: 720px) {
+  .jdet { padding: var(--space-4); }
+  .jdet2, .bkv { grid-template-columns: minmax(0, 1fr); }
+  .bkv { gap: 0; }
+  .bkv dd { margin-bottom: var(--space-2); }
+}
+
+/* ---- Journeys list (handoff 6) ---- */
+.jfind { flex: none; max-width: 480px; }
+.jlist { display: flex; flex-direction: column; }
+.jlrow { position: relative; display: grid; grid-template-columns: 232px minmax(0, 1fr) auto; align-items: center; gap: var(--space-2) var(--space-6); padding: var(--space-4) var(--space-3); margin: 0 calc(-1 * var(--space-3)); border: 0; border-radius: var(--radius-lg); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.jlrow + .jlrow::before { content: ""; position: absolute; left: var(--space-3); right: var(--space-3); top: 0; height: 1px; background: var(--color-border-default); }
+.jlrow:hover::before, .jlrow:hover + .jlrow::before { display: none; }
+.jlrow:hover { background: var(--color-surface-raised); }
+.jlrow:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.jlrow .prin-t b { font: var(--font-weight-semibold) var(--type-body-doc-size)/var(--type-body-doc-line) var(--type-body-doc-family); }
+.jlrow .crow-s { font-variant-numeric: tabular-nums; }
+.jlrow .crow-s[data-note] { color: var(--color-text-secondary); font-weight: var(--font-weight-semibold); }
+.jmini { display: flex; gap: 6px; }
+.jmw { flex: none; display: flex; flex-direction: column; gap: 3px; width: 38px; height: 56px; box-sizing: border-box; padding: 6px 5px 5px; border-radius: var(--radius-sm); background: var(--color-surface-raised); }
+.jlrow:hover .jmw { background: var(--color-surface-sunken); }
+.jmw i { display: block; flex: none; height: 3px; border-radius: 2px; background: var(--color-border-default); }
+.jmw .j-t { width: 60%; background: var(--color-text-tertiary); opacity: .7; }
+.jmw .j-r { height: 9px; border-radius: 3px; }
+.jmw .j-f, .jmw .j-f2, .jmw .j-o { height: 7px; border-radius: 2px; background: transparent; box-shadow: inset 0 0 0 1px var(--color-text-tertiary); opacity: .6; }
+.jmw .j-f2 { width: 55%; }
+.jmw .j-o { box-shadow: inset 0 0 0 1px var(--color-border-default); opacity: 1; }
+.jmw .j-b { height: 7px; margin-top: auto; border-radius: 2px; background: var(--color-text-primary); }
+.jmw .j-b2 { height: 7px; margin-top: auto; border-radius: 2px; background: transparent; box-shadow: inset 0 0 0 1px var(--color-text-tertiary); }
+.jmw .j-c { width: 10px; height: 10px; border-radius: var(--radius-full); background: var(--color-text-tertiary); opacity: .5; }
+.jlive { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin: 0; color: var(--color-text-secondary); }
+
+@media (max-width: 640px) {
+  .jlrow { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
+  .jmini { grid-column: 1 / -1; }
+  .jlrow .crow-s[data-t], .jlrow .crow-s[data-note] { grid-column: 1 / -1; white-space: normal; text-align: left; }
+}

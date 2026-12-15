@@ -1,0 +1,11 @@
+.g-seg { display: inline-flex; gap: var(--space-0-5); padding: var(--space-0-5); border-radius: var(--radius-md); background: var(--color-surface-sunken); }
+.g-seg button {
+  display: inline-flex; align-items: center; gap: var(--space-1-5); height: var(--size-control-xs); padding: 0 var(--space-2);
+  border: 0; border-radius: var(--radius-sm); background: transparent; cursor: pointer;
+  font: var(--font-weight-semibold) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family); color: var(--color-text-secondary);
+}
+.g-seg button[aria-checked=true] { background: var(--color-surface-canvas); color: var(--color-text-primary); box-shadow: var(--elevation-1); }
+/* Handoff 16: a hover shows at a glance. */
+.g-seg button { transition: background-color .12s, color .12s; }
+.g-seg button:not([aria-checked=true]):hover { background: var(--color-action-quiet-pressed); color: var(--color-text-primary); }
+@media (prefers-reduced-motion: reduce) { .g-seg button { transition: none; } }

@@ -1,0 +1,25 @@
+/* Base layer: element defaults bound to tokens. Structure only, no raw colors. */
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-surface-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--type-body-default-family);
+  font-size: var(--type-body-default-size);
+  line-height: var(--type-body-default-line);
+  font-weight: var(--type-body-default-weight);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.t-display { font: var(--type-display-weight) var(--type-display-size)/var(--type-display-line) var(--type-display-family); letter-spacing: var(--type-display-tracking); }
+.t-title-1 { font: var(--type-title-1-weight) var(--type-title-1-size)/var(--type-title-1-line) var(--type-title-1-family); letter-spacing: var(--type-title-1-tracking); }
+.t-title-2 { font: var(--type-title-2-weight) var(--type-title-2-size)/var(--type-title-2-line) var(--type-title-2-family); letter-spacing: var(--type-title-2-tracking); }
+.t-title-3 { font: var(--type-title-3-weight) var(--type-title-3-size)/var(--type-title-3-line) var(--type-title-3-family); letter-spacing: var(--type-title-3-tracking); }
+.t-doc { font: var(--type-body-doc-weight) var(--type-body-doc-size)/var(--type-body-doc-line) var(--type-body-doc-family); }
+.t-label { font: var(--type-label-weight) var(--type-label-size)/var(--type-label-line) var(--type-label-family); }
+.t-caption { font: var(--type-caption-weight) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family); }
+.t-code { font: var(--type-code-weight) var(--type-code-size)/var(--type-code-line) var(--type-code-family); }
+.muted { color: var(--color-text-secondary); }

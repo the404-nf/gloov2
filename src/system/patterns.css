@@ -1,0 +1,39 @@
+/* Patterns (handoff 9). Every value from tokens. */
+.pmini { display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 72px; height: 52px; padding: var(--space-1-5) var(--space-2); border-radius: var(--radius-md); background: var(--color-surface-raised); }
+.jlrow:has(.pmini) { grid-template-columns: 72px minmax(0, 1fr) auto; }
+.jlrow:hover .pmini { background: var(--color-surface-sunken); }
+.pmini i { display: block; height: 6px; border-radius: 2px; background: var(--color-surface-canvas); box-shadow: inset 0 0 0 1px var(--color-border-strong); }
+.pmini .pm-h { width: 50%; }
+.pmini .pm-b { height: 7px; background: var(--color-text-primary); box-shadow: none; }
+.pmini .pm-t { width: 70%; height: 3px; background: var(--color-border-strong); box-shadow: none; }
+.pmini .pm-c { width: 40%; height: 4px; }
+.pmini .pm-r { background: linear-gradient(90deg, var(--color-border-strong) 55%, transparent 55% 75%, var(--color-border-strong) 75%) center / 100% 3px no-repeat; box-shadow: none; }
+.pmini .pm-k { height: 12px; background: var(--color-surface-sunken); box-shadow: none; }
+.pmini .pm-o { height: 8px; }
+
+.puse { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: var(--space-6); align-items: start; }
+.pstage { --pnum-bg: var(--color-accent-default); --pnum-fg: var(--color-black); --pnum-font: var(--type-caption-family); display: flex; flex-direction: column; align-items: center; gap: var(--space-4); padding: var(--space-6); border-radius: var(--radius-lg); background: var(--color-surface-raised); }
+.pdraw { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; max-width: 440px; color: var(--color-text-primary); padding: var(--space-5) var(--space-5) var(--space-5) calc(var(--space-5) + var(--space-8)); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+.pdp { position: relative; display: flex; }
+.pdp[data-half] { width: 50%; }
+.pdp:last-child { margin-top: var(--space-2); }
+.pnum { display: inline-grid; place-items: center; flex: none; width: 20px; height: 20px; border-radius: var(--radius-full); background: var(--pnum-bg, var(--color-accent-default)); color: var(--pnum-fg, var(--color-black)); font: var(--font-weight-semibold) 11px/1 var(--pnum-font, var(--type-caption-family)); }
+.pdp > .pnum { position: absolute; left: calc(-1 * var(--space-8)); top: var(--space-0-5); }
+.pbtn { width: 100%; pointer-events: none; }
+.pparts { display: flex; flex-direction: column; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.pparts li { display: flex; align-items: flex-start; gap: var(--space-3); }
+.pparts .prin-t .clink { align-self: flex-start; font-weight: var(--font-weight-semibold); }
+.pspec { display: inline-flex; align-items: center; gap: var(--space-3); }
+.pspec b { min-width: 24px; font-variant-numeric: tabular-nums; }
+/* Parts of a drawing are Roda's components; these only lay them out. */
+.pdraw[data-id=product-list] { max-width: 100%; }
+.pw { width: 100%; min-width: 0; }
+.pcol { display: flex; flex-direction: column; gap: var(--space-4); }
+.prow { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.pgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); width: 100%; }
+.pnone { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); width: 100%; padding: var(--space-6) var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-raised); font-family: var(--font-family-ui); }
+.pnone span { color: var(--color-text-secondary); }
+.pdraw .rd-dialog { width: 100%; }
+@media (max-width: 900px) { .puse { grid-template-columns: 1fr; } }
+.phub { display: flex; padding: var(--space-2); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+.phub .pmini { width: 96px; height: 72px; }

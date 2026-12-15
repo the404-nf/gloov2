@@ -1,0 +1,8 @@
+/* Placeholder pages and the object page template. Every value from tokens. */
+.page { display: flex; flex-direction: column; gap: var(--layout-section); padding: var(--space-5) var(--space-6) var(--space-10); }
+.otabs { margin-top: calc(-1 * var(--space-4)); }
+.ch-acts .g-btn[aria-pressed=true] { background: var(--color-surface-sunken); color: var(--color-text-primary); }
+@container (max-width: 700px) { .page { padding: var(--space-4); } }
+.orec { margin: var(--layout-group) 0 0; }
+.oagent-same { margin: calc(-1 * var(--layout-group)) 0 0; }
+.ovbody { display: contents; }

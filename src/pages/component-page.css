@@ -1,0 +1,48 @@
+/* Component page, calmer: one column, four tabs by question. Every value from tokens. */
+.tabp { display: flex; flex-direction: column; gap: var(--layout-section); }
+
+/* stage */
+.stage-wrap { display: flex; flex-direction: column; }
+.stage-wrap[data-full] { position: fixed; inset: 0; z-index: 50; padding: var(--space-4); background: var(--color-surface-raised); }
+.stage-wrap[data-full] .cv { flex: 1; }
+.cv { display: grid; place-items: center; min-height: 300px; padding: var(--space-10) var(--space-6); border-radius: var(--radius-xl); color: var(--color-text-primary); background: var(--color-surface-sunken); transition: filter .2s; }
+.cv[data-variation=hc] .g-btn[data-variant=secondary], .cv[data-variation=hc] .g-btn[data-variant=ghost] { box-shadow: inset 0 0 0 2px var(--color-text-primary); }
+.set { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: var(--space-8); }
+.set figure { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); margin: 0; }
+.set figcaption { font: var(--type-caption-weight) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family); color: var(--color-text-secondary); }
+.under { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-2) var(--space-4); padding-top: var(--space-3); }
+.under-l, .under-r { display: flex; align-items: center; gap: var(--space-1); }
+.under .g-btn[aria-pressed=true] { background: var(--color-surface-sunken); color: var(--color-text-primary); }
+.under-sel .g-select-l { font-size: 0; gap: 0; }
+.under-note { margin: var(--space-2) 0 0; color: var(--color-text-tertiary); font-size: var(--type-caption-size); }
+.opt-ck { display: grid; place-items: center; width: 16px; height: 16px; flex: none; }
+.phone { display: flex; flex-direction: column; gap: var(--space-2); width: 260px; padding: var(--space-5) var(--space-4) var(--space-4); border-radius: 28px; background: var(--color-surface-canvas); box-shadow: var(--elevation-2); }
+.phone .g-btn { width: 100%; }
+.phone-st { display: flex; justify-content: space-between; margin-bottom: 56px; font-size: 11px; font-weight: var(--font-weight-semibold); }
+.phone h4 { font: var(--font-weight-semibold) var(--type-body-doc-size)/var(--type-body-doc-line) var(--font-family-ui); }
+.phone p { margin-bottom: var(--space-3); font-size: var(--type-label-size); color: var(--color-text-secondary); }
+.msg { display: grid; grid-template-columns: 32px 1fr; gap: var(--space-2-5); width: min(100%, 420px); padding: var(--space-3); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); font-size: var(--type-label-size); }
+.msg-av { width: 32px; height: 32px; border-radius: var(--radius-md); background: var(--color-accent-default); }
+.msg-bk { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+/* Slack's own Block Kit look: these colors are Slack's, not Gloo tokens. */
+.msg-bk span { display: inline-flex; align-items: center; height: 28px; padding: 0 var(--space-3); border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--color-border-strong); font-size: var(--type-caption-size); font-weight: var(--font-weight-bold); }
+.msg-bk span[data-pri] { background: #007a5a; color: #fff; box-shadow: none; }
+.chatfb { display: flex; flex-direction: column; gap: var(--space-2); width: min(100%, 440px); font-size: var(--type-body-default-size); line-height: 22px; }
+.chatfb-u { align-self: flex-end; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+
+
+/* guidelines */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--layout-group) var(--layout-section); }
+.dd { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-4); margin-top: var(--space-3); }
+.dd figure { display: flex; flex-direction: column; gap: var(--space-2); margin: 0; }
+.ex { display: flex; justify-content: center; align-items: center; gap: var(--space-2); min-height: 112px; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-sunken); color: var(--color-text-primary); }
+.dd figcaption { color: var(--color-text-secondary); font-size: var(--type-label-size); }
+.acc { max-width: 72ch; color: var(--color-text-secondary); font: var(--type-body-doc-weight) var(--type-body-doc-size)/var(--type-body-doc-line) var(--type-body-doc-family); }
+
+/* relationships: plain lists, one line each */
+.relp { display: flex; flex-direction: column; gap: var(--space-1); }
+.relp + .relp { margin-top: var(--space-4); }
+
+.proj-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); margin-bottom: var(--space-3); }
+
+.gl-top { display: flex; justify-content: flex-end; margin-bottom: calc(-1 * var(--layout-group)); }

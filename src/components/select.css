@@ -1,0 +1,8 @@
+.g-select-l { display: inline-flex; align-items: center; gap: var(--space-1-5); font: var(--font-weight-medium) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family); color: var(--color-text-secondary); }
+.g-select { position: relative; display: inline-flex; }
+.g-select::after { content: ""; position: absolute; right: var(--space-2); top: 50%; width: 6px; height: 6px; margin-top: -5px; border: solid var(--color-text-tertiary); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); pointer-events: none; }
+.g-select select, .g-select-btn {
+  height: var(--size-control-sm); padding: 0 28px 0 var(--space-2); border: 0; border-radius: var(--radius-md); appearance: none; cursor: pointer; white-space: nowrap;
+  box-shadow: inset 0 0 0 1px var(--color-border-strong); background: var(--color-surface-canvas); color: var(--color-text-primary);
+  font: var(--font-weight-medium) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family);
+}

@@ -1,0 +1,6 @@
+/* Releases list (handoff 10). Rows are the calm rows; the dot sits before the date. */
+.rls { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-2); }
+.rlfind { margin-bottom: var(--space-2); }
+.rlyears { display: flex; flex-direction: column; }
+.rlyears > .cgrp:first-child { box-shadow: none; }
+.rlmore { margin-top: var(--space-2); }

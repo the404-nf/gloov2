@@ -1,0 +1,1242 @@
+{
+  "color": {
+    "white": {
+      "$value": "#ffffff"
+    },
+    "black": {
+      "$value": "#0b0b0f"
+    },
+    "gray": {
+      "25": {
+        "$value": "#f7f6f8"
+      },
+      "50": {
+        "$value": "#f5f4f7"
+      },
+      "75": {
+        "$value": "#efeef1"
+      },
+      "100": {
+        "$value": "#ececef"
+      },
+      "200": {
+        "$value": "#e2e1e6"
+      },
+      "300": {
+        "$value": "#dcdbe2"
+      },
+      "350": {
+        "$value": "#c9c8d0"
+      },
+      "400": {
+        "$value": "#a9a8b3"
+      },
+      "450": {
+        "$value": "#93929d"
+      },
+      "475": {
+        "$value": "#8f8e98"
+      },
+      "500": {
+        "$value": "#86858f"
+      },
+      "525": {
+        "$value": "#7d7c87"
+      },
+      "600": {
+        "$value": "#6b6a74"
+      },
+      "650": {
+        "$value": "#5c5b65"
+      },
+      "675": {
+        "$value": "#55545f"
+      },
+      "690": {
+        "$value": "#3d3c46"
+      },
+      "700": {
+        "$value": "#3a3942"
+      },
+      "750": {
+        "$value": "#302f37"
+      },
+      "800": {
+        "$value": "#26252c"
+      },
+      "850": {
+        "$value": "#222128"
+      },
+      "900": {
+        "$value": "#1d1c22"
+      },
+      "925": {
+        "$value": "#17161b"
+      },
+      "950": {
+        "$value": "#0f0e12"
+      }
+    },
+    "pink": {
+      "50": {
+        "$value": "#fff4f8"
+      },
+      "100": {
+        "$value": "#ffe3ee"
+      },
+      "300": {
+        "$value": "#ff8fbd"
+      },
+      "400": {
+        "$value": "#ff5c9a"
+      },
+      "500": {
+        "$value": "#ff3d8b"
+      },
+      "600": {
+        "$value": "#e0106b"
+      },
+      "700": {
+        "$value": "#b0124f"
+      },
+      "800": {
+        "$value": "#8f0e40"
+      },
+      "200": {
+        "$value": "#ffb3d1"
+      }
+    },
+    "blue": {
+      "100": {
+        "$value": "#e3ecff"
+      },
+      "400": {
+        "$value": "#8fb0ff"
+      },
+      "600": {
+        "$value": "#1f6feb"
+      },
+      "700": {
+        "$value": "#1c3ca8"
+      },
+      "800": {
+        "$value": "#162f85"
+      },
+      "300": {
+        "$value": "#b3caff"
+      }
+    },
+    "green": {
+      "100": {
+        "$value": "#e1f5e8"
+      },
+      "400": {
+        "$value": "#5fd39a"
+      },
+      "700": {
+        "$value": "#1f7a45"
+      }
+    },
+    "amber": {
+      "100": {
+        "$value": "#fdf1d6"
+      },
+      "400": {
+        "$value": "#f5c451"
+      },
+      "600": {
+        "$value": "#d98a00"
+      },
+      "800": {
+        "$value": "#805600"
+      }
+    },
+    "red": {
+      "100": {
+        "$value": "#fde7e8"
+      },
+      "200": {
+        "$value": "#ffc9c9"
+      },
+      "300": {
+        "$value": "#ffabab"
+      },
+      "400": {
+        "$value": "#ff8b8b"
+      },
+      "500": {
+        "$value": "#e05252"
+      },
+      "600": {
+        "$value": "#c62828"
+      },
+      "700": {
+        "$value": "#a32f33"
+      },
+      "800": {
+        "$value": "#87262a"
+      },
+      "900": {
+        "$value": "#6b1d21"
+      }
+    },
+    "$type": "color",
+    "violet": {
+      "100": {
+        "$value": "#eeeaff"
+      },
+      "300": {
+        "$value": "#c4b5fd"
+      },
+      "400": {
+        "$value": "#a58bff"
+      },
+      "500": {
+        "$value": "#7a5cff"
+      },
+      "600": {
+        "$value": "#6d4ce6"
+      },
+      "700": {
+        "$value": "#5236b8"
+      }
+    },
+    "areia": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Areia"
+        }
+      },
+      "50": {
+        "$value": "#fbfaf6"
+      },
+      "100": {
+        "$value": "#f3efe6"
+      },
+      "200": {
+        "$value": "#e4ded1"
+      },
+      "300": {
+        "$value": "#cbc3b4",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "400": {
+        "$value": "#ada597",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#8f877a"
+      },
+      "600": {
+        "$value": "#6b645a",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "700": {
+        "$value": "#4a443c"
+      },
+      "800": {
+        "$value": "#2e2a25",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#1a1714"
+      },
+      "950": {
+        "$value": "#110f0d",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      }
+    },
+    "limao": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Limão"
+        }
+      },
+      "50": {
+        "$value": "#f9fde6",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "100": {
+        "$value": "#f1fbc7"
+      },
+      "200": {
+        "$value": "#e7f89a",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#ddf56b"
+      },
+      "400": {
+        "$value": "#d2f24e",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#c8f031"
+      },
+      "600": {
+        "$value": "#a3c51c",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "700": {
+        "$value": "#7e9a0c"
+      },
+      "800": {
+        "$value": "#5e7309",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#3d4a06"
+      }
+    },
+    "brasa": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Brasa",
+          "theme": "joga"
+        }
+      },
+      "50": {
+        "$value": "#fff4ef",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "100": {
+        "$value": "#ffe7dc"
+      },
+      "200": {
+        "$value": "#ffc4ad",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#ffa07d"
+      },
+      "400": {
+        "$value": "#ff7548",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#ff4b14"
+      },
+      "600": {
+        "$value": "#d93a00"
+      },
+      "700": {
+        "$value": "#a82d00",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "800": {
+        "$value": "#7e2200",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#5c1800"
+      }
+    },
+    "carvao": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Carvão",
+          "theme": "joga"
+        }
+      },
+      "0": {
+        "$value": "#ffffff"
+      },
+      "50": {
+        "$value": "#f8f8f7",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "100": {
+        "$value": "#f2f2f0"
+      },
+      "200": {
+        "$value": "#ddddd9"
+      },
+      "300": {
+        "$value": "#c2c2bd",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "400": {
+        "$value": "#a3a39e",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#85857f"
+      },
+      "600": {
+        "$value": "#5f5f5a",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "700": {
+        "$value": "#3a3a37"
+      },
+      "800": {
+        "$value": "#232321",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#0e0e0d"
+      }
+    },
+    "jeans": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Jeans",
+          "theme": "rua"
+        }
+      },
+      "50": {
+        "$value": "#f3f5f9",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "100": {
+        "$value": "#e6eaf3"
+      },
+      "200": {
+        "$value": "#c8d0e3",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#a9b5d1"
+      },
+      "400": {
+        "$value": "#8494bc",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#5e73a6"
+      },
+      "600": {
+        "$value": "#4d6190",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "700": {
+        "$value": "#3d4f7c"
+      },
+      "800": {
+        "$value": "#2d3a5e",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#1e2742"
+      }
+    },
+    "linho": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Linho",
+          "theme": "rua"
+        }
+      },
+      "50": {
+        "$value": "#faf7f1"
+      },
+      "100": {
+        "$value": "#f4efe6"
+      },
+      "200": {
+        "$value": "#e5ddce"
+      },
+      "300": {
+        "$value": "#ccc2b0",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "400": {
+        "$value": "#b0a695",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#948b7b"
+      },
+      "600": {
+        "$value": "#6e6557",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "700": {
+        "$value": "#4d463b"
+      },
+      "800": {
+        "$value": "#352f27",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#231f19"
+      },
+      "950": {
+        "$value": "#17140f",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      }
+    },
+    "sucesso": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Sucesso"
+        }
+      },
+      "100": {
+        "$value": "#e3f3e9",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#6fcb93",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#1f8a4c"
+      },
+      "700": {
+        "$value": "#156337",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#0b3a20",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      }
+    },
+    "aviso": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Aviso"
+        }
+      },
+      "100": {
+        "$value": "#fcf4cc",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#f2d45c",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#e5b800"
+      },
+      "700": {
+        "$value": "#8a6f00",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#4a3b00",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      }
+    },
+    "erro": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Erro"
+        }
+      },
+      "100": {
+        "$value": "#fbe4e4",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "200": {
+        "$value": "#f6b8b8",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#ee8a8a",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "400": {
+        "$value": "#e25555",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#d12b2b"
+      },
+      "600": {
+        "$value": "#b01f1f",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "700": {
+        "$value": "#8e1a1a",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "800": {
+        "$value": "#6e1414",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#4d0e0e",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      }
+    },
+    "info": {
+      "$extensions": {
+        "gloo": {
+          "system": "roda",
+          "name": "Info"
+        }
+      },
+      "100": {
+        "$value": "#e3edf8",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "300": {
+        "$value": "#7faee0",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "500": {
+        "$value": "#2b6cb0"
+      },
+      "700": {
+        "$value": "#1e4e80",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      },
+      "900": {
+        "$value": "#0f2a47",
+        "$extensions": {
+          "gloo": {
+            "filled": true
+          }
+        }
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "0-5": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "icon-gap"
+          ]
+        }
+      }
+    },
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "icon-gap",
+            "control-inset"
+          ]
+        }
+      }
+    },
+    "1-5": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "icon-gap",
+            "control-inset"
+          ]
+        }
+      }
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "icon-gap",
+            "control-inset"
+          ]
+        }
+      }
+    },
+    "2-5": {
+      "$value": {
+        "value": 10,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "layout-chrome"
+          ]
+        }
+      }
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "control-inset"
+          ]
+        }
+      }
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "control-inset",
+            "between-components"
+          ]
+        }
+      }
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "between-components"
+          ]
+        }
+      }
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "between-groups"
+          ]
+        }
+      }
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "between-sections"
+          ]
+        }
+      }
+    },
+    "10": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "12": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "16": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "18": {
+      "$value": {
+        "value": 72,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "24": {
+      "$value": {
+        "value": 96,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "page-layout"
+          ]
+        }
+      }
+    },
+    "0": {
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "reset"
+          ]
+        }
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "control-corner",
+            "small-control"
+          ]
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "control-corner"
+          ]
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "container-corner"
+          ]
+        }
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "overlay-corner"
+          ]
+        }
+      }
+    },
+    "full": {
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      },
+      "$description": "tags, chips and avatars. Pill buttons were ruled out on 1 Dec",
+      "$extensions": {
+        "gloo": {
+          "usage": [
+            "pill"
+          ]
+        }
+      }
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "control": {
+      "xs": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        }
+      },
+      "sm": {
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        }
+      },
+      "md": {
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        }
+      },
+      "lg": {
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        }
+      }
+    },
+    "row": {
+      "compact": {
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        }
+      },
+      "default": {
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        }
+      },
+      "comfortable": {
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        }
+      }
+    },
+    "badge": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "logo": {
+      "$description": "Gloo's wordmark height: the sidebar, the entry pages, and the smallest it is ever shown (below that, the icon).",
+      "sidebar": {
+        "$value": {
+          "value": 22,
+          "unit": "px"
+        }
+      },
+      "entry": {
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        }
+      },
+      "min": {
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "title": {
+        "$value": "Inter Tight, system-ui, sans-serif"
+      },
+      "ui": {
+        "$value": "Albert Sans, system-ui, sans-serif"
+      },
+      "mono": {
+        "$value": "JetBrains Mono, ui-monospace, monospace"
+      },
+      "archivo": {
+        "$value": "Archivo, system-ui, sans-serif",
+        "$extensions": {
+          "gloo": {
+            "system": "roda"
+          }
+        }
+      },
+      "barlow": {
+        "$value": "Barlow Condensed, system-ui, sans-serif",
+        "$extensions": {
+          "gloo": {
+            "system": "roda",
+            "theme": "joga"
+          }
+        }
+      },
+      "caprasimo": {
+        "$value": "Caprasimo, Georgia, serif",
+        "$extensions": {
+          "gloo": {
+            "system": "roda",
+            "theme": "rua"
+          }
+        }
+      },
+      "dmsans": {
+        "$value": "DM Sans, system-ui, sans-serif",
+        "$extensions": {
+          "gloo": {
+            "system": "roda"
+          }
+        }
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": 400
+      },
+      "medium": {
+        "$value": 500
+      },
+      "semibold": {
+        "$value": 600
+      },
+      "bold": {
+        "$value": 700
+      },
+      "heavy": {
+        "$value": 800
+      }
+    },
+    "title": {
+      "$description": "How titles are set. Themes map these.",
+      "weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.bold}"
+      },
+      "style": {
+        "$type": "other",
+        "$value": "normal"
+      },
+      "case": {
+        "$type": "other",
+        "$value": "none"
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+/* Brand pages (handoff 6, Ginga's logo from handoff 15). Every color from tokens. The logo's colors are Ginga's, from the primitives. */
+
+/* ---- The logo: Ginga's wordmark and G, in the text color. Sizes follow the font size. ---- */
+.blg { display: inline-flex; align-items: center; color: inherit; white-space: nowrap; font-size: 28px; line-height: 1; }
+.blg .rd-lock { gap: .3em; }
+.blg .rd-wm { height: .72em; }
+.blg .rd-lock b { font-size: .9em; }
+.blg-mk { display: inline-flex; align-items: center; justify-content: center; width: 1.4em; height: 1.4em; border-radius: var(--radius-md); background: var(--color-limao-500); color: var(--color-areia-900); }
+.blg-mk svg { width: .7em; height: .7em; }
+/* On Limão: the full lockup on the brand's fill, in Areia 900. */
+.blg[data-kind=one] { padding: .4em .6em; border-radius: var(--radius-md); background: var(--color-limao-500); color: var(--color-areia-900); }
+
+/* Logo tiles keep their colors in dark mode: they show the logo on white and on black. */
+.blg-use { display: flex; flex-direction: column; gap: var(--space-3); }
+.blg-box { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border-radius: var(--radius-xl); box-shadow: inset 0 0 0 1px var(--color-border-subtle); }
+.blg-t { display: flex; align-items: center; justify-content: center; height: 200px; }
+.blg-t .blg { font-size: 40px; }
+.blg-t[data-bg=light] { background: var(--color-white); color: var(--color-black); }
+.blg-t[data-bg=dark] { background: var(--color-black); color: var(--color-white); }
+
+.bvers { display: flex; flex-direction: column; }
+.bvers > div { display: grid; grid-template-columns: 136px minmax(0, 1fr) auto; align-items: center; gap: var(--space-2) var(--space-5); padding: var(--space-3) 0; box-shadow: inset 0 -1px 0 var(--color-border-default); }
+.bvers > div:last-child { box-shadow: none; }
+.bvth { display: flex; align-items: center; justify-content: center; height: 56px; border-radius: var(--radius-lg); background: var(--color-surface-raised); }
+.bvth .blg { font-size: 20px; }
+
+.bdonts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+.bdonts figure { display: flex; flex-direction: column; gap: var(--space-2); margin: 0; }
+.bdonts figcaption { display: flex; align-items: center; gap: var(--space-1-5); color: var(--color-text-primary); font-size: var(--type-label-size); }
+.bdt { position: relative; display: flex; align-items: center; justify-content: center; height: 96px; overflow: hidden; border-radius: var(--radius-lg); background: var(--color-surface-raised); }
+.bdt .blg { font-size: 22px; }
+.bd-str { display: inline-block; transform: scaleX(1.5); }
+.bd-col .blg { color: var(--color-brasa-500); }
+.bdt[data-busy] { background: repeating-linear-gradient(45deg, var(--color-border-default) 0 10px, var(--color-surface-sunken) 10px 20px, var(--color-text-tertiary) 20px 30px); }
+
+/* ---- Brand list pictures ---- */
+.bth .blg { font-size: 26px; }
+.bth[data-k=arch] { gap: 5px; }
+.bth[data-k=arch] i { display: block; width: 16px; height: 16px; border-radius: 5px; background: var(--color-text-tertiary); opacity: .55; }
+.bth[data-k=arch] i:first-child { width: 24px; height: 24px; border-radius: 7px; background: var(--color-text-primary); opacity: 1; }
+.bth[data-k=voice] i { font: var(--font-weight-bold) var(--type-title-2-size)/1 var(--font-family-title); font-style: normal; }
+.bth[data-k=photo] { gap: var(--space-1); }
+.bth[data-k=photo] i { display: block; width: 26px; height: 32px; border-radius: var(--radius-sm); background: var(--color-border-default); }
+.bth[data-k=photo] i + i { height: 24px; background: var(--color-text-tertiary); opacity: .5; }
+.bth[data-k=ill] i { display: block; width: 26px; height: 26px; border-radius: var(--radius-full); box-shadow: inset 0 0 0 1.5px var(--color-text-tertiary); }
+
+/* ---- Brand architecture: a small tree ---- */
+.btree { display: flex; flex-direction: column; }
+.btop { display: flex; justify-content: center; }
+.btop .bcard { width: calc(50% - var(--space-2)); }
+.bln { display: block; width: 100%; height: 32px; }
+.bln path { fill: none; stroke: var(--color-border-strong); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.bkids { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.bcard { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius-xl); background: var(--color-surface-raised); }
+.bcard-t { display: flex; align-items: center; justify-content: center; height: 104px; background: var(--color-white); color: var(--color-black); box-shadow: inset 0 0 0 1px var(--color-border-subtle); border-radius: var(--radius-xl) var(--radius-xl) 0 0; }
+.bcard-t .blg { font-size: 26px; }
+.bcard-b { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-3) var(--space-4) var(--space-4); }
+.bcard-b b { font-weight: var(--font-weight-semibold); }
+.bcard-b span { font-size: var(--type-label-size); line-height: var(--type-label-line); }
+.bcard-b .clink { align-self: flex-start; margin-top: var(--space-1); }
+
+/* ---- Tone of voice ---- */
+.btraits { display: flex; flex-direction: column; gap: var(--space-4); }
+.btrait { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: start; gap: var(--space-2) var(--space-4); }
+.bdd { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+.bdd p { display: flex; flex-direction: column; gap: var(--space-1); margin: 0; padding: var(--space-3) var(--space-3); border-radius: var(--radius-lg); line-height: 22px; }
+.bdd p { color: var(--color-text-primary); }
+.bdd .ddl { font: var(--font-weight-semibold) var(--type-caption-size)/16px var(--type-label-family); }
+.btry { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.btry input { flex: 1 1 260px; min-width: 0; height: var(--size-control-lg); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--color-surface-raised); color: var(--color-text-primary); font: inherit; outline: 0; }
+.btry input:focus-visible { box-shadow: inset 0 0 0 2px var(--color-text-primary); }
+.bout { display: flex; flex-direction: column; gap: var(--space-1-5); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-raised); }
+.bout p { margin: 0; }
+
+@media (max-width: 640px) {
+  .blg-box, .bdonts, .bdd, .btrait { grid-template-columns: minmax(0, 1fr); }
+  .blg-t { height: 132px; }
+  .bvers > div { grid-template-columns: 96px minmax(0, 1fr); }
+  .bvers .bv-a { grid-column: 2; }
+  .btop .bcard { width: 100%; }
+  .bln { display: none; }
+  .bkids { grid-template-columns: minmax(0, 1fr); margin: var(--space-3) 0 0 var(--space-4); padding-left: var(--space-4); box-shadow: inset 1px 0 0 var(--color-border-default); }
+}

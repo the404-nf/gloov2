@@ -1,0 +1,27 @@
+/* The page of a Roda component (handoff 15, Part 3). The stage and examples are client areas; the rest is Gloo. */
+.rc-cv { place-items: center; }
+.rc-col { display: flex; flex-direction: column; gap: var(--space-4); width: min(100%, calc(var(--space-24) * 3)); }
+.rc-col.rc-wide { width: min(100%, calc(var(--space-24) * 5)); }
+.rc-col.rc-tight { align-items: flex-start; gap: var(--space-1); width: auto; }
+.rc-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-2); }
+.rc-row.rc-gap { align-items: flex-start; gap: var(--space-10); }
+.rc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); width: 100%; max-width: calc(var(--space-24) * 8); }
+.rc-try { display: flex; align-items: center; gap: var(--space-1-5); margin: calc(var(--space-2) * -1) 0 0; }
+.rc-center { display: flex; align-items: center; justify-content: center; padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); background: var(--color-surface-raised); color: var(--color-text-primary); }
+.rc-center b { font-size: var(--type-body-default-size); white-space: nowrap; }
+
+/* Examples inside do and don't frames */
+.rc-ex { flex-wrap: wrap; }
+.rc-ex .rc-row { flex-wrap: nowrap; }
+.rc-say { color: var(--color-text-primary); font: var(--font-weight-medium) var(--type-body-default-size)/var(--type-body-default-line) var(--font-family-ui); text-align: center; }
+.rc-limao-text { color: var(--color-limao-500); font: var(--font-weight-semibold) var(--type-label-size)/1 var(--font-family-ui); }
+.rc-ex[data-dd=dont] .rc-limao-text { padding: var(--space-1) var(--space-2); background: var(--color-white); }
+.rc-dots { display: flex; gap: var(--space-3); }
+.rc-dots i { width: var(--space-6); height: var(--space-6); border-radius: var(--radius-full); }
+.rc-stars-only small { display: none; }
+.rc-chip-dark { display: inline-flex; align-items: center; height: var(--size-control-sm); padding: 0 var(--space-3); border-radius: var(--radius-full); background: var(--color-border-strong); color: var(--color-text-primary); font: var(--font-weight-medium) var(--type-label-size)/1 var(--font-family-ui); }
+
+@media (max-width: 760px) {
+  .rc-grid { grid-template-columns: minmax(0, 1fr); max-width: calc(var(--space-24) * 3); }
+  .rc-row.rc-gap { gap: var(--space-4); }
+}

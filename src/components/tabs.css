@@ -1,0 +1,10 @@
+.g-tabs { display: flex; gap: var(--space-6); box-shadow: inset 0 -1px 0 var(--color-border-subtle); overflow-x: auto; scrollbar-width: none; }
+.g-tabs button {
+  position: relative; display: inline-flex; align-items: center; gap: var(--space-1-5); height: var(--size-control-lg); padding: 0; border: 0; background: transparent; cursor: pointer; white-space: nowrap;
+  font: var(--font-weight-semibold) var(--type-label-size)/var(--type-label-line) var(--type-label-family); color: var(--color-text-secondary);
+}
+.g-tabs button:hover { color: var(--color-text-primary); }
+.g-tabs button[aria-selected=true] { color: var(--color-text-primary); }
+.g-tabs button[aria-selected=true]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px; background: var(--color-text-primary); }
+.g-tabs-ct { color: var(--color-text-tertiary); font-weight: var(--font-weight-medium); }
+.g-tabs-dot { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--color-accent-default); }

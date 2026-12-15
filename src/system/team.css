@@ -1,0 +1,34 @@
+/* People, agents and roles (handoff 12). Every value from tokens. */
+.tjem { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1-5); max-width: 560px; min-height: var(--size-control-lg); padding: var(--space-1-5) var(--space-2); border-radius: var(--radius-md); background: var(--color-surface-raised); cursor: text; }
+.tjem:focus-within { box-shadow: inset 0 0 0 2px var(--color-text-primary); }
+.tjem input { flex: 1; min-width: 160px; height: var(--size-control-sm); padding: 0 var(--space-1); border: 0; background: none; color: var(--color-text-primary); font: inherit; outline: 0; }
+.tjchip { display: inline-flex; align-items: center; gap: var(--space-1); max-width: 100%; height: var(--size-control-sm); padding: 0 var(--space-1) 0 var(--space-3); border-radius: var(--radius-full); background: var(--color-surface-canvas); box-shadow: inset 0 0 0 1px var(--color-border-default); font-size: var(--type-label-size); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.tjchip button { display: inline-grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: var(--radius-full); background: none; color: var(--color-text-secondary); font: inherit; cursor: pointer; }
+.tjchip button:hover { background: var(--color-surface-sunken); color: var(--color-text-primary); }
+.tjsel select { height: var(--size-control-md); min-width: 180px; font-size: var(--type-label-size); }
+.tjsel[data-size=sm] select { height: var(--size-control-sm); min-width: 0; font-size: var(--type-caption-size); }
+.tjbtns { display: inline-flex; flex-wrap: wrap; gap: var(--space-2); }
+.tjname { height: var(--size-control-sm); max-width: 320px; }
+.tjta { width: 100%; max-width: 640px; padding: var(--space-3); border: 0; border-radius: var(--radius-md); background: var(--color-surface-raised); color: var(--color-text-primary); font: inherit; line-height: var(--type-body-default-line); resize: vertical; outline: 0; }
+.tjta:focus { box-shadow: inset 0 0 0 2px var(--color-text-primary); }
+.tjsteps { display: flex; flex-direction: column; gap: var(--space-1-5); margin: 0; padding-left: var(--space-5); }
+.tjsteps li { padding-left: var(--space-1); }
+.tjsteps li::marker { color: var(--color-text-secondary); font-variant-numeric: tabular-nums; }
+.tjdlg { display: flex; flex-direction: column; gap: var(--space-4); }
+.tjdlg .mkin { max-width: none; }
+.tjdlg .mkbot { padding-top: var(--space-3); }
+.tjf { display: flex; flex-direction: column; gap: var(--space-2); }
+.tjnote { margin: 0; }
+
+/* Team: invited rows and agents not connected yet */
+.tm .tm-inv { cursor: default; }
+.tm-inv .av { background: var(--color-surface-sunken); color: var(--color-text-secondary); }
+.tm-inv .prin-t b { font-weight: var(--font-weight-regular); }
+.tm-sent { color: var(--color-text-secondary); font-size: var(--type-label-size); }
+.tm-acts { display: none; gap: var(--space-3); }
+.tm-inv:is(:hover, :focus-within) .tm-acts { display: inline-flex; }
+@media (hover: none) { .tm-inv .tm-acts { display: inline-flex; } }
+.tm-inv .tm-l, .tm-o .tm-l { display: none; }
+.tm-inv .tm-w, .tm-o .tm-w { grid-column: 3 / 5; }
+@container (max-width: 820px) { .tm-inv .tm-w, .tm-o .tm-w { grid-column: 2; } }
+.tjdlg .tjsel[data-size=sm] select { min-width: 180px; }

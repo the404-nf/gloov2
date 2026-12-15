@@ -1,0 +1,48 @@
+/* The organization home (handoff 9). Every value from tokens. */
+.logo-org { background: var(--color-text-primary); color: var(--color-surface-canvas); font: var(--font-weight-bold) var(--type-caption-size)/1 var(--type-caption-family); }
+.orows .crow-l, .orows .crow-m { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.orows .crow { align-items: center; }
+.dis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.di { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-3) var(--space-3); align-items: start; padding: var(--space-3) var(--space-3) var(--space-4); border: 0; border-radius: var(--radius-xl); background: none; color: var(--color-text-primary); font: inherit; text-align: left; cursor: pointer; box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.di:hover { background: var(--color-surface-raised); }
+.di:hover .dicv { background: var(--color-surface-sunken); }
+.dtx { display: flex; flex-direction: column; gap: var(--space-0-5); min-width: 0; padding-left: var(--space-1); }
+.dtx b { font: var(--type-title-3-weight) var(--type-title-3-size)/var(--type-title-3-line) var(--type-title-3-family); letter-spacing: var(--type-title-3-tracking); }
+.dtx span { color: var(--color-text-secondary); }
+.drl { padding-right: var(--space-1); color: var(--color-text-tertiary); font-size: var(--type-label-size); line-height: var(--type-title-3-line); white-space: nowrap; }
+
+/* The preview: drawn from each design infrastructure's own color and corner. */
+.dicv { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: var(--space-4); height: 176px; padding: var(--space-5); overflow: hidden; border-radius: var(--radius-lg); background: var(--color-surface-raised); }
+.dicv[data-di=roda] { --k: var(--color-action-primary-background); --rd: var(--radius-md); background: var(--color-surface-canvas); }
+.dicv[data-di=roda] .pc { background: var(--color-surface-raised); box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.dicv .pimg { position: relative; height: 52px; border-radius: var(--rd); background: var(--color-surface-sunken); }
+.dicv .pbg { position: absolute; top: var(--space-1-5); left: var(--space-1-5); width: 22px; height: 10px; border-radius: var(--radius-sm); background: var(--color-status-accent-background); }
+.dicv .pwm { height: 16px; color: var(--color-text-primary); }
+.dicv .psz { flex: none; width: 26px; height: 22px; border-radius: var(--rd); box-shadow: inset 0 0 0 1px var(--color-border-strong); }
+.dicv .psz.on { background: var(--color-selected-background); box-shadow: none; }
+.dicv[data-di=backstage] { --k: var(--color-blue-600); --rd: var(--radius-sm); }
+.dicv i, .dicv span { display: block; }
+.dicv .pc { flex: none; display: flex; flex-direction: column; gap: var(--space-2); width: 136px; padding: var(--space-3); border-radius: calc(var(--rd) + 4px); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+.dicv .pcol { flex: none; display: flex; flex-direction: column; gap: var(--space-2); width: 136px; }
+.dicv .pcol.nar { width: 104px; }
+.dicv .pr { display: flex; align-items: center; gap: var(--space-1-5); }
+.dicv .pl { height: 8px; border-radius: var(--radius-sm); background: var(--color-text-primary); opacity: .8; }
+.dicv .pl.dim { opacity: .25; }
+.dicv .w60 { width: 60%; } .dicv .w40 { width: 40%; }
+.dicv .pb { flex: none; width: 48px; height: 22px; border-radius: var(--rd); background: var(--k); }
+.dicv .pb.gh { background: transparent; box-shadow: inset 0 0 0 1.5px var(--color-text-tertiary); }
+.dicv .pb.wide { width: 100%; }
+.dicv .pin { height: 24px; border-radius: var(--rd); background: var(--color-surface-canvas); box-shadow: inset 0 0 0 1px var(--color-border-strong); }
+.dicv .ptg { flex: none; width: 30px; height: 18px; border-radius: var(--radius-full); background: var(--k); position: relative; }
+.dicv .ptg::after { content: ""; position: absolute; top: 3px; right: 3px; width: 12px; height: 12px; border-radius: var(--radius-full); background: var(--color-white); }
+.dicv .pch { flex: none; width: 36px; height: 18px; border-radius: var(--radius-full); background: color-mix(in srgb, var(--k) 22%, var(--color-surface-canvas)); }
+.dicv .pch.off { background: var(--color-border-default); }
+.dicv .ptab { flex: none; width: 36px; height: 8px; border-radius: var(--radius-sm); background: var(--color-border-strong); }
+.dicv .ptab.on { background: var(--k); }
+.dicv .ptb { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--rd); background: var(--color-surface-canvas); box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.dicv .ptb i { height: 18px; box-shadow: inset 0 -1px 0 var(--color-border-subtle); background: linear-gradient(90deg, transparent 10px, var(--color-border-default) 10px, var(--color-border-default) 60px, transparent 60px) center / 100% 6px no-repeat; }
+.dicv .ptb i:first-child { background-color: var(--color-surface-sunken); }
+@media (max-width: 720px) { .dis { grid-template-columns: 1fr; } .dicv { height: 148px; } }
+/* The organization has no crumbs: its bar only shows on a phone, for the menu. */
+.obar { display: none; }
+@media (max-width: 900px) { .obar { display: flex; } }

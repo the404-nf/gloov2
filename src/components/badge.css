@@ -1,0 +1,12 @@
+.g-badge {
+  display: inline-flex; align-items: center; gap: var(--space-1-5); width: max-content;
+  height: var(--size-badge); padding: 0 var(--space-2); border-radius: var(--radius-full); white-space: nowrap;
+  font: var(--font-weight-semibold) var(--type-caption-size)/var(--type-caption-line) var(--type-caption-family);
+}
+.g-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.g-badge[data-tone=neutral] { background: var(--color-status-neutral-background); color: var(--color-status-neutral-foreground); }
+.g-badge[data-tone=accent] { background: var(--color-status-accent-background); color: var(--color-status-accent-foreground); }
+.g-badge[data-tone=info] { background: var(--color-status-info-background); color: var(--color-status-info-foreground); }
+.g-badge[data-tone=success] { background: var(--color-status-success-background); color: var(--color-status-success-foreground); }
+.g-badge[data-tone=warning] { background: var(--color-status-warning-background); color: var(--color-status-warning-foreground); }
+.g-badge[data-tone=danger] { background: var(--color-status-danger-background); color: var(--color-status-danger-foreground); }

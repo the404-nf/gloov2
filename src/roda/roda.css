@@ -1,0 +1,24 @@
+/* Roda, Ginga's design system, as it shows inside Gloo (handoff 15).
+   Only areas that show the client's system carry data-ds-theme, and only there do these rules apply.
+   Gloo's own interface never reads them, so a Gloo button and a Roda button always look different. */
+[data-ds-theme] { font-family: var(--type-body-default-family); }
+/* Roda's secondary action is an outline in the text color. */
+[data-ds-theme] .g-btn[data-variant=secondary] { box-shadow: inset 0 0 0 1.5px var(--color-action-secondary-foreground); }
+[data-ds-theme] .g-btn { font-family: var(--font-family-ui); font-weight: var(--font-weight-semibold); }
+/* A title in the theme's face: Archivo, Barlow Condensed in capitals, or Caprasimo. */
+[data-ds-theme] .rd-title { font-family: var(--font-family-title); font-weight: var(--font-title-weight); font-style: var(--font-title-style); text-transform: var(--font-title-case); letter-spacing: 0; }
+
+/* Ginga's logo. The wordmark is drawn on a 436 by 100 grid with 20 wide strokes. */
+.rd-wm { display: block; height: 18px; width: auto; overflow: visible; }
+.rd-wm[data-lean] { transform: skewX(-12deg); }
+.rd-lock { display: inline-flex; align-items: center; gap: var(--space-2); color: inherit; }
+.rd-lock b { font-size: 22px; line-height: 1; }
+.rd-lock[data-size=lg] { gap: var(--space-3); }
+.rd-lock[data-size=lg] .rd-wm { height: 40px; }
+.rd-lock[data-size=lg] b { font-size: 46px; }
+.rd-lock[data-size=sm] .rd-wm { height: 12px; }
+.rd-lock[data-size=sm] b { font-size: 15px; }
+/* The square of Roda in Gloo's sidebar: the G on Limão. These are the client's primitives, not Gloo's. */
+.logo.rd-sq { background: var(--color-limao-500); color: var(--color-areia-900); }
+.logo.rd-sq svg { width: 16px; height: 16px; }
+.logo.rd-sq[data-small] svg { width: 11px; height: 11px; }

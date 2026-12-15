@@ -1,0 +1,110 @@
+/* Code and Relationships tabs on component and token pages (handoff 4). Every value from tokens. */
+
+/* ---- Code ---- */
+.octrl { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.ochan { display: inline-flex; align-items: center; gap: var(--space-1-5); }
+.ochan i { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--color-status-warning-foreground); }
+.ocode { position: relative; border-radius: var(--radius-lg); background: var(--color-surface-sunken); }
+.ocode pre { margin: 0; padding: var(--space-4) var(--space-5); overflow-x: auto; color: var(--color-text-primary); font: var(--type-code-weight) var(--type-code-size)/var(--type-code-line) var(--type-code-family); white-space: pre; }
+.ocode[data-tall] pre { max-height: 440px; overflow-y: auto; }
+.ocode-cp { position: absolute; top: var(--space-2); right: var(--space-2); z-index: 1; }
+.ck-k { color: var(--color-code-keyword); }
+.ck-s { color: var(--color-code-string); }
+.ck-c { color: var(--color-code-comment); font-style: italic; }
+.osrc { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-4); font-size: var(--type-label-size); }
+.osrc .cmono { min-width: 0; overflow-wrap: anywhere; }
+.osrc > .g-btn { margin-left: auto; }
+.obehind { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin: 0; }
+.obehind i { width: 8px; height: 8px; flex: none; border-radius: var(--radius-full); background: var(--color-status-warning-foreground); }
+.obehind > span { flex: 1; min-width: 200px; }
+
+/* ---- Relationships ---- */
+.onums { display: flex; flex-wrap: wrap; gap: var(--space-6) var(--space-16); }
+.onums div { display: flex; flex-direction: column; gap: var(--space-1); }
+.onums b { font: var(--type-number-weight) var(--type-number-size)/var(--type-number-line) var(--type-number-family); letter-spacing: var(--type-number-tracking); }
+.onums span { color: var(--color-text-secondary); }
+
+.orel { position: relative; display: flex; flex-direction: column; gap: var(--layout-group); }
+.orel[data-v=g] .orel-v { position: absolute; top: var(--space-4); left: var(--space-4); z-index: 3; padding: var(--space-1) var(--space-1) var(--space-1) var(--space-3); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+.orel-v { display: flex; align-items: center; gap: var(--space-2); align-self: flex-start; }
+.orel[data-v=g] .olist { display: none; }
+
+.obox { position: relative; overflow: hidden; border-radius: var(--radius-xl); cursor: grab; touch-action: none; user-select: none;
+  background-color: var(--color-surface-raised); background-image: radial-gradient(var(--color-border-default) 1px, transparent 1px); background-size: var(--space-4) var(--space-4); }
+.obox[data-drag] { cursor: grabbing; }
+.ograph { position: absolute; top: 50%; left: 50%; width: max-content; display: grid; grid-template-columns: max-content auto max-content; align-items: center; gap: var(--space-24); padding: var(--space-6); transform-origin: center; }
+.ograph[data-anim] { transition: transform .26s ease; }
+.ograph > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.ograph > svg path { fill: none; stroke: var(--color-relation-idle-line); stroke-width: 1; transition: stroke .12s; }
+.ograph > svg path[data-grp][data-k=comp], .ograph > svg path[data-on][data-k=comp] { stroke: var(--color-relation-component-line); }
+.ograph > svg path[data-grp][data-k=tok], .ograph > svg path[data-on][data-k=tok] { stroke: var(--color-relation-token-line); }
+.ograph > svg path[data-grp][data-k=pat], .ograph > svg path[data-on][data-k=pat] { stroke: var(--color-relation-pattern-line); }
+.ograph > svg path[data-on] { stroke-width: 2; }
+
+.ogcol { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+.ogh { margin: 0 0 var(--space-1); font: var(--type-title-3-weight) var(--type-title-3-size)/var(--type-title-3-line) var(--type-title-3-family); }
+.ogg { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-1-5); }
+.ocat { display: inline-flex; align-items: center; gap: var(--space-1-5); margin: 0; color: var(--color-text-secondary); font: var(--font-weight-semibold) var(--type-label-size)/var(--type-label-line) var(--type-label-family); }
+.ocat i { width: 6px; height: 6px; border-radius: var(--radius-full); background: var(--color-text-tertiary); }
+.ocat[data-k=comp] i { background: var(--color-relation-component-line); }
+.ocat[data-k=tok] i { background: var(--color-relation-token-line); }
+.ocat[data-k=pat] i { background: var(--color-relation-pattern-line); }
+.ocat span { color: var(--color-text-tertiary); font-weight: var(--font-weight-regular); }
+.ogtog { height: var(--size-control-xs); padding: 0 var(--space-1); margin-left: calc(-1 * var(--space-1)); border: 0; border-radius: var(--radius-sm); background: transparent; cursor: pointer; }
+.ogtog:hover { color: var(--color-text-primary); }
+.ogtog svg { transition: transform .15s; transform: rotate(90deg); }
+.ogtog[aria-expanded=false] svg { transform: none; }
+.onode { display: inline-flex; align-items: baseline; gap: var(--space-1-5); height: var(--size-control-sm); padding: 0 var(--space-3); border: 0; border-radius: var(--radius-full); cursor: pointer; color: var(--color-text-primary); white-space: nowrap;
+  font: var(--font-weight-semibold) var(--type-label-size)/var(--size-control-sm) var(--type-label-family); }
+.onode small { color: var(--color-text-secondary); font-weight: var(--font-weight-regular); font-size: var(--type-caption-size); }
+.onode[data-k=comp] { background: var(--color-relation-component-fill); }
+.onode[data-k=tok] { background: var(--color-relation-token-fill); }
+.onode[data-k=pat] { background: var(--color-relation-pattern-fill); }
+.onode:hover, .onode[aria-pressed=true] { box-shadow: inset 0 0 0 1px currentColor; }
+.onode:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.ohub { position: relative; z-index: 1; display: grid; place-items: center; }
+.ohub .g-btn { pointer-events: none; }
+.ohub-sw { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+.ohub-sw i { width: var(--space-16); height: var(--space-16); border-radius: var(--radius-lg); box-shadow: var(--elevation-1); }
+.ohub-sw small { color: var(--color-text-secondary); font-size: var(--type-caption-size); }
+
+.ocard { position: absolute; z-index: 2; display: flex; flex-direction: column; gap: var(--space-2); width: 232px; padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-2); cursor: default; user-select: text; }
+.ocard > b { padding-right: var(--space-6); font: var(--font-weight-semibold) var(--type-body-default-size)/var(--type-body-default-line) var(--type-body-default-family); }
+.ocard > p { margin: 0; font-size: var(--type-label-size); }
+.ocard dl { display: flex; flex-direction: column; gap: var(--space-2); margin: var(--space-1) 0; }
+.ocard dt { color: var(--color-text-secondary); font-size: var(--type-caption-size); }
+.ocard dd { margin: 0; font: var(--font-weight-semibold) var(--type-label-size)/var(--type-label-line) var(--type-label-family); }
+.ocard .clink { align-self: flex-start; font-size: var(--type-label-size); }
+.ocard-x { position: absolute; top: var(--space-2); right: var(--space-2); display: grid; place-items: center; width: var(--size-control-xs); height: var(--size-control-xs); border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--color-text-secondary); cursor: pointer; }
+.ocard-x:hover { background: var(--color-surface-sunken); color: var(--color-text-primary); }
+
+.ocap { position: absolute; left: var(--space-5); bottom: var(--space-4); right: 180px; margin: 0; color: var(--color-text-secondary); font-size: var(--type-label-size); pointer-events: none; }
+.ocap[data-on] { color: var(--color-text-primary); }
+.ozoom { position: absolute; top: var(--space-4); right: var(--space-4); z-index: 3; display: flex; padding: var(--space-1); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1); }
+.ozoom button { min-width: var(--size-control-sm); height: var(--size-control-sm); padding: 0 var(--space-2); border: 0; border-radius: var(--radius-md); background: transparent; color: var(--color-text-primary); cursor: pointer; font: var(--font-weight-semibold) var(--type-label-size)/1 var(--type-label-family); }
+.ozoom button:hover { background: var(--color-surface-sunken); }
+
+.olist, .ogov { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--layout-group) var(--layout-section); align-items: start; }
+.olg { display: flex; flex-direction: column; gap: var(--space-1); }
+.olg + .olg { margin-top: var(--space-4); }
+.ogov .olg + .olg { margin-top: 0; }
+.olist .cli-t b, .ogov .cli-t b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* A phone and a screen reader get the list. */
+@container (max-width: 640px) {
+  .orel-v, .obox { display: none; }
+  .orel[data-v=g] .olist { display: grid; }
+  .onums { gap: var(--space-4) var(--space-8); }
+}
+
+/* ---- Specs: a decided value ends with "Why" ---- */
+.owhy { margin-left: var(--space-2); font-size: var(--type-label-size); color: var(--color-text-secondary); }
+.ogov-all { align-self: flex-start; margin-top: var(--space-2); }
+.ocat[data-k=prim] i { background: var(--color-relation-primitive-line); }
+.onode[data-k=prim] { background: var(--color-relation-primitive-fill); }
+.ograph > svg path[data-grp][data-k=prim], .ograph > svg path[data-on][data-k=prim] { stroke: var(--color-relation-primitive-line); }
+.omore { height: var(--size-control-sm); padding: 0 var(--space-3); border: 1px dashed var(--color-border-strong); border-radius: var(--radius-full); background: transparent; color: var(--color-text-secondary); cursor: pointer;
+  font: var(--font-weight-semibold) var(--type-label-size)/calc(var(--size-control-sm) - 2px) var(--type-label-family); }
+.omore:hover { color: var(--color-text-primary); background: var(--color-surface-canvas); }
+.ohub-aa { display: grid; place-items: center; width: var(--space-16); height: var(--space-16); border-radius: var(--radius-lg); background: var(--color-surface-canvas); box-shadow: var(--elevation-1);
+  font: var(--font-weight-bold) var(--type-title-2-size)/1 var(--type-title-2-family); }
